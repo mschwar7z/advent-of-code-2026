@@ -1,6 +1,6 @@
 import heapq
 
-with open("inputData.txt") as f:
+with open("Input Data/inputDataDay1.txt") as f:
     data = f.read()
 
 lines = data.splitlines()
